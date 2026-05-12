@@ -10,7 +10,7 @@ export function WeekdayHeader() {
       {ui.weekdays.map((label, i) => (
         <div
           key={label}
-          className={`text-center text-xs font-medium py-2 ${
+          className={`text-center text-[10px] lg:text-xs font-medium py-1 lg:py-2 ${
             i >= 5 ? 'text-red-400' : 'text-gray-500 dark:text-gray-400'
           }`}
         >

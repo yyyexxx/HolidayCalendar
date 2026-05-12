@@ -13,8 +13,8 @@ function App() {
   return (
     <div className="min-h-screen bg-gray-50 dark:bg-gray-950 text-gray-900 dark:text-gray-100">
       <header className="sticky top-0 z-10 bg-white/80 dark:bg-gray-900/80 backdrop-blur border-b border-gray-200 dark:border-gray-800">
-        <div className="max-w-screen-xl mx-auto px-4 h-12 flex items-center justify-between">
-          <h1 className="text-sm font-semibold text-gray-800 dark:text-gray-200">
+        <div className="max-w-screen-xl mx-auto px-3 lg:px-4 h-10 lg:h-12 flex items-center justify-between">
+          <h1 className="text-xs lg:text-sm font-semibold text-gray-800 dark:text-gray-200">
             {ui.title}
           </h1>
           <div className="flex items-center gap-1">
@@ -38,7 +38,7 @@ function App() {
         </div>
       </header>
 
-      <main className="max-w-screen-xl mx-auto p-4 flex gap-4">
+      <main className="max-w-screen-xl mx-auto p-2 lg:p-4 flex flex-col lg:flex-row gap-2 lg:gap-4">
         <CalendarShell />
         <DetailPanel />
       </main>

@@ -25,7 +25,7 @@ export function DayCell({ date, holidays, isSelected, currentMonth, lang, onSele
     <button
       onClick={() => onSelect(dateStr)}
       className={`
-        relative flex flex-col items-stretch p-0.5 min-h-[72px]
+        relative flex flex-col items-stretch p-0.5 min-h-[56px] lg:min-h-[72px]
         border border-gray-100 dark:border-gray-700
         transition-colors cursor-pointer
         ${!inMonth ? 'opacity-30' : ''}
@@ -39,7 +39,7 @@ export function DayCell({ date, holidays, isSelected, currentMonth, lang, onSele
     >
       <span
         className={`
-          text-xs font-semibold self-end mb-0.5 w-6 h-6 flex items-center justify-center rounded-full
+          text-[10px] lg:text-xs font-semibold self-end mb-0.5 w-5 h-5 lg:w-6 lg:h-6 flex items-center justify-center rounded-full
           ${today && !isSelected
             ? 'bg-amber-500 text-white'
             : isSelected
@@ -55,8 +55,8 @@ export function DayCell({ date, holidays, isSelected, currentMonth, lang, onSele
           <HolidayTag key={h.id} name={h.name} nameEn={h.nameEn} type={h.type} lang={lang} />
         ))}
         {overflow > 0 && (
-          <span className="text-[10px] text-gray-400 dark:text-gray-500 pl-1">
-            +{overflow} {lang === 'zh' ? '更多' : 'more'}
+          <span className="text-[8px] lg:text-[10px] text-gray-400 dark:text-gray-500 pl-0.5 lg:pl-1">
+            +{overflow}
           </span>
         )}
       </div>

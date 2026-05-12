@@ -7,7 +7,7 @@ export function Legend() {
   const types = Object.keys(HOLIDAY_TYPE_COLORS) as HolidayType[]
 
   return (
-    <div className="flex flex-wrap gap-2">
+    <div className="flex flex-wrap gap-1.5 lg:gap-2">
       {types.map((type) => (
         <span
           key={type}

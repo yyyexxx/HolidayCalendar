@@ -14,7 +14,7 @@ export function HolidayTag({ name, nameEn, type, lang }: Props) {
 
   return (
     <span
-      className="block text-[10px] leading-tight truncate px-0.5 rounded-sm"
+      className="block text-[8px] lg:text-[10px] leading-tight truncate px-0.5 rounded-sm"
       style={{
         color,
         backgroundColor: `${color}15`,

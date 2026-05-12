@@ -12,7 +12,7 @@ export function HolidayCard({ holiday, lang }: Props) {
 
   return (
     <div
-      className="p-3 rounded-lg border-l-[3px] bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 shadow-sm"
+      className="p-2.5 lg:p-3 rounded-lg border-l-[3px] bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 shadow-sm"
       style={{ borderLeftColor: color }}
     >
       <div className="flex items-start justify-between gap-2">
